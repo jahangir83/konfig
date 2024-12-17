@@ -8,8 +8,8 @@
     "dist/**/*"
   ],
   "scripts": {
-    "dev": "nodemon --watch './src/**/*' -e ts --exec 'yarn build'",
-    "build": "yarn clean && tsc && yarn generate",
+    "dev": "node init && nodemon --watch './src/**/*' -e ts --exec 'yarn build'",
+    "build": "node init && yarn clean && tsc && yarn generate",
     "generate": "ts-node src/generate.ts",
     "test-sdk": "../konfig-cli/bin/dev test",
     "bump-sdk": "../konfig-cli/bin/dev bump -m",

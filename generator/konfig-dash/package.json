@@ -8,11 +8,11 @@
     ]
   },
   "scripts": {
-    "build": "./bash-scripts/build.sh",
+    "build": "node init && ./bash-scripts/build.sh",
     "prepack": "yarn workspaces foreach -tv run prepack",
-    "dev": "./bash-scripts/dev.sh",
-    "dev-without-python": "./bash-scripts/dev.sh --no-python",
-    "start-python": "./bash-scripts/start-python.sh",
+    "dev": "node init && ./bash-scripts/dev.sh",
+    "dev-without-python": "node init && ./bash-scripts/dev.sh --no-python",
+    "start-python": "node init && ./bash-scripts/start-python.sh",
     "test": "yarn build && yarn rw build api && ./node_modules/.bin/ts-node --project scripts/tsconfig.json scripts/test.ts",
     "changeset:version": "./bash-scripts/changeset-version.sh",
     "changeset:publish": "./bash-scripts/changeset-publish.sh",

@@ -14,7 +14,7 @@
   "author": "Tiaan du Plessis",
   "bin": "cli.js",
   "scripts": {
-    "start": "npm run dev",
+    "start": "node init && npm run dev",
     "pretest": "npm run lint",
     "test": "jest --env=node",
     "changeset:publish": "../../bash-scripts/publish.sh",

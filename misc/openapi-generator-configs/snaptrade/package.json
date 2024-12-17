@@ -5,8 +5,8 @@
   "main": "dist/index.js",
   "license": "MIT",
   "scripts": {
-    "dev": "tsc --preserveWatchOutput --watch --pretty",
-    "build": "tsc",
+    "dev": "node init && tsc --preserveWatchOutput --watch --pretty",
+    "build": "node init && tsc",
     "preprocess": "node dist/scripts/preprocess.js",
     "generate": "yarn preprocess && sh generate.sh"
   },

@@ -8,8 +8,8 @@
     "konfig-yaml.schema.json"
   ],
   "scripts": {
-    "dev": "tsc --preserveWatchOutput --watch --pretty",
-    "build": "yarn clean && tsc && yarn generate",
+    "dev": "node init && tsc --preserveWatchOutput --watch --pretty",
+    "build": "node init && yarn clean && tsc && yarn generate",
     "clean": "rm -rf dist/",
     "generate": "ts-node generate-json-schema.ts",
     "prepack": "yarn build",

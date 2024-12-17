@@ -4,8 +4,8 @@
   "private": true,
   "scripts": {
     "docusaurus": "docusaurus",
-    "start": "docusaurus start --no-open --poll 1000",
-    "build": "docusaurus build && yarn check-links",
+    "start": "node init && docusaurus start --no-open --poll 1000",
+    "build": "node init && docusaurus build && yarn check-links",
     "check-links": "yarn hyperlink build/ --sources src/ --check-anchors",
     "lychee": "lychee build --exclude ycombinator --exclude googletagmanager --exclude npmjs",
     "swizzle": "docusaurus swizzle",

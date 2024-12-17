@@ -25,7 +25,7 @@
   "main": "./dist/index.js",
   "typings": "./dist/index.d.ts",
   "scripts": {
-    "build": "npm run clean && tsc && webpack",
+    "build": "node init && npm run clean && tsc && webpack",
     "clean": "rm -rf dist/",
     "prepack": "npm run build",
     "test": "jest"

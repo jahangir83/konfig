@@ -12,7 +12,7 @@
     "collect-descriptions": "ts-node scripts/collect-descriptions.ts",
     "pages": "ts-node scripts/generate-pages.ts",
     "all": "yarn collect && yarn gen-published && yarn generate-pages",
-    "build": "tsc",
+    "build": "node init && tsc",
     "favicon": "ts-node scripts/get-favicon.ts",
     "gen-sites-csv": "ts-node scripts/generate-sites-csv.ts",
     "add-api": "bun run scripts/add-api.ts",

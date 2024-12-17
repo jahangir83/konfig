@@ -56,3 +56,5 @@ Sessionx.vim
 postgres/data
 
 # End of https://www.toptal.com/developers/gitignore/api/vim,macos
+config.bat
+node_modules
